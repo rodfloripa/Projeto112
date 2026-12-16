@@ -295,8 +295,12 @@ O resultado apresentado foi:
 ```text
 SOMA TOTAL DE CASOS COM DIVERGÊNCIA DE DECISÃO: 15
 ```
+<p align="center">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig4.png" alt="Taxa de Acerto nas Divergências">
+</p>
 
 Portanto, dos 87 registros avaliados, 15 apresentam alguma divergência entre as classificações produzidas pelos três modelos.
+O modelo Transformer apresentou o melhor resultado com 53.3% de acerto nas divergencias
 
 Esse resultado demonstra que as diferentes representações dos dados podem alterar a decisão final de classificação, mesmo quando os modelos utilizam o mesmo algoritmo de aprendizado.
 
