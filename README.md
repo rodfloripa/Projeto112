@@ -147,17 +147,29 @@ As previsões dos modelos foram:
 
 ## 7. Análise Visual dos Resultados
 
-### Figura 1 — Estabilidade do KS por Safra (`fig1.png`)
 
-> **[Inserir fig1.png aqui — Gráfico: KS por Safra - Teste (Meses 9 a 12) - Estabilidade ao Longo do Tempo]**
+<p align="center">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig1.png">
+</p>
+
+<p align="center">
+  Figura 1 — Estabilidade do KS por Safra 
+</p>
+
+
 
 <p align="justify">O gráfico apresenta a evolução mensal do KS nas safras 9 a 12, permitindo comparar a capacidade discriminatória dos três modelos ao longo do período de teste.</p>
 
 **O que observar:** comparar o comportamento do Baseline, Baseline + TF-IDF e Baseline + Transformer para verificar a consistência temporal dos resultados fora da base de treinamento.
 
-### Figura 2 — Curva ROC Comparativa (`fig2.png`)
+<p align="center">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig2.png">
+</p>
+<p align="center">
+  Figura 2 — Curva ROC Comparativa
+</p>
 
-> **[Inserir fig2.png aqui — Gráfico: Curva ROC - Comparação dos Três Modelos]**
+
 
 <p align="justify">A curva ROC permite visualizar a relação entre a taxa de verdadeiros positivos e a taxa de falsos positivos para diferentes limiares de classificação.</p>
 
@@ -167,9 +179,13 @@ As previsões dos modelos foram:
 - Baseline + TF-IDF: AUC de 1,0000, com separação perfeita.
 - Baseline + Transformer: AUC de 1,0000, também com separação perfeita.
 
-### Figura 3 — Importância das Features no Modelo Transformer (`fig3.png`)
+<p align="center">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig3.png">
+</p>
 
-> **[Inserir fig3.png aqui — Gráfico: Top 10 Features - Modelo com Transformer]**
+<p align="center">
+  Figura 3 — Importância das Features no Modelo Transformer
+</p>
 
 <p align="justify">O gráfico apresenta a importância das variáveis utilizadas pelo XGBoost na arquitetura híbrida com Transformer.</p>
 
