@@ -189,7 +189,7 @@ Para cada safra, o notebook separa os clientes classificados como bons e maus pa
 O objetivo é observar a capacidade de separação entre as duas classes em cada grupo de duração do crédito.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig1.png" alt="Estabilidade do KS por Safra">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig1.png" alt="Estabilidade do KS por Safra">
 </p>
 
 <p align="center">
@@ -211,7 +211,7 @@ A curva ROC relaciona a taxa de verdadeiros positivos (TPR) com a taxa de falsos
 A área sob a curva, denominada AUC, resume a capacidade discriminativa de cada modelo.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig2.png" alt="Curva ROC Comparativa">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig2.png" alt="Curva ROC Comparativa">
 </p>
 
 <p align="center">
@@ -229,7 +229,7 @@ A terceira análise apresenta as dez variáveis mais importantes do modelo XGBoo
 O notebook utiliza os valores de `feature_importances_` do modelo e seleciona as dez maiores importâncias.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig3.png" alt="Importância das Variáveis do Modelo Transformer">
+  <img src="https://github.com/rodfloripa/Projeto112/blob/main/fig3.png" alt="Importância das Variáveis do Modelo Transformer">
 </p>
 
 <p align="center">
