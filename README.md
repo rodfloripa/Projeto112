@@ -9,6 +9,8 @@
 
 <p align="justify">Este projeto investiga se a incorporação de representações textuais pode melhorar a capacidade preditiva de um modelo XGBoost aplicado à classificação de risco de crédito. Para isso, utiliza-se a base real German Credit Risk, disponibilizada pela University of California Irvine (UCI), e são construídas representações textuais artificiais a partir de algumas características dos clientes.</p>
 
+<p align="justify">A ideia de representar comportamento financeiro como texto se aproxima da proposta do nuFormer, modelo desenvolvido pelo Nubank para modelar hábitos financeiros. Em vez de analisar cada transação de forma isolada, o nuFormer utiliza a arquitetura Transformer para ler a sequência de gastos do cliente como se fosse uma frase, transformando seu histórico em uma representação rica que pode ser reutilizada em tarefas como crédito, fraude e personalização. O trabalho foi apresentado no artigo <i>“Your Spending Needs Attention: Modeling Financial Habits with Transformers”</i>.</p>
+
 <p align="justify">A comparação considera três configurações: um modelo XGBoost utilizando exclusivamente as variáveis originais, um modelo XGBoost combinado com TF-IDF e outro combinado com embeddings produzidos por um Sentence Transformer. A avaliação utiliza uma separação por safras artificiais, curvas ROC, estabilidade do KS e acurácia das decisões com um limiar de risco definido em 35%.</p>
 
 <p align="justify">O objetivo é verificar se as representações textuais acrescentam capacidade discriminativa ao modelo tradicional e avaliar as diferenças de desempenho entre as três abordagens.</p>
