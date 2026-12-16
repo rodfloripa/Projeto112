@@ -188,9 +188,13 @@ Para cada safra, o notebook separa os clientes classificados como bons e maus pa
 
 O objetivo é observar a capacidade de separação entre as duas classes em cada grupo de duração do crédito.
 
-\<p align="center">   \<img src="[https://github.com/rodfloripa/Projeto112/blob/main/fig1.png](https://github.com/rodfloripa/Projeto112/blob/main/fig1.png)"> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig1.png" alt="Estabilidade do KS por Safra">
+</p>
 
-\<p align="center">   Figura 1 — Estabilidade do KS por Safra \</p>
+<p align="center">
+  Figura 1 — Estabilidade do KS por Safra
+</p>
 
 A análise da figura permite comparar a discriminação dos modelos nas diferentes safras artificiais. Uma curva com valores mais elevados indica maior separação entre as distribuições dos scores de bons e maus pagadores naquele grupo.
 
@@ -206,9 +210,13 @@ A curva ROC relaciona a taxa de verdadeiros positivos (TPR) com a taxa de falsos
 
 A área sob a curva, denominada AUC, resume a capacidade discriminativa de cada modelo.
 
-\<p align="center">   \<img src="[https://github.com/rodfloripa/Projeto112/blob/main/fig2.png](https://github.com/rodfloripa/Projeto112/blob/main/fig2.png)"> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig2.png" alt="Curva ROC Comparativa">
+</p>
 
-\<p align="center">   Figura 2 — Curva ROC Comparativa \</p>
+<p align="center">
+  Figura 2 — Curva ROC Comparativa
+</p>
 
 A comparação das curvas permite identificar qual configuração apresenta melhor capacidade de ordenação dos clientes conforme o risco estimado.
 
@@ -220,13 +228,13 @@ A terceira análise apresenta as dez variáveis mais importantes do modelo XGBoo
 
 O notebook utiliza os valores de `feature_importances_` do modelo e seleciona as dez maiores importâncias.
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/rodfloripa/Projeto112/blob/main/fig3.png](https://github.com/rodfloripa/Projeto112/blob/main/fig3.png)">
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rodfloripa/Projeto112/main/fig3.png" alt="Importância das Variáveis do Modelo Transformer">
+</p>
 
-\<p align="center">
-&#x20; Figura 3 — Importância das Variáveis do Modelo Transformer
-\</p>
+<p align="center">
+  Figura 3 — Importância das Variáveis do Modelo Transformer
+</p>
 
 A figura permite observar quais variáveis receberam maior importância durante o treinamento do modelo combinado.
 
